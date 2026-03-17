@@ -1,0 +1,19 @@
+body {
+    font-family:Arial;
+}
+
+.menu-container
+{
+display:flex;
+flex-wrap:wrap;
+flex-direction: column;
+gap:5px
+}
+
+.menu-item{
+    flex-basics:250px;
+    background-color:palevioletred;
+    padding:20px;
+    text-align:center;
+    border:1px solid black;
+}
